@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Charles Zagada | Game Developer Portfolio</title>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <a href="#home" class="logo" style="text-decoration: none;">DEV.PORTFOLIO</a>
+        
+        <button class="hamburger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </button>
+
+        <div class="nav-links" id="nav-links">
+            <a href="#home">Home</a>
+            <a href="#games">Games</a>
+            <!-- s -->
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <section class="hero" id="home">
+        
+        <div class="profile-wrapper">
+            <img src="image/profile.jpg" alt="Charles Zagada" class="profile-pic">
+        </div>
+
+        <p class="hero-greeting">Hello, I am</p>
+        <h1 class="hero-name">Charles Zagada</h1>
+        
+        <h2 class="hero-subtitle">
+            Building Worlds, <span style="color: #f0f6fc;">One Line of Code at a Time.</span><br>
+            Specializing in immersive mechanics & visual storytelling.
+        </h2>
+
+        <a href="#games" class="btn">View My Work</a>
+        
+    </section>
+
+    <section id="games" class="container">
+        <h2 class="section-title">Solo Projects</h2>
+        <p class="section-subtitle">Games I made from start to finish on my own.</p>
+        
+        <div class="games-grid games-grid-solo">
+            
+            <div class="game-card">
+                <img src="image/optimized/RedZoneRush_Poster.webp" alt="Red Zone Rush" class="game-img" loading="lazy" decoding="async">
+                <div class="game-info">
+                    <div class="game-tags">Unity / C# / Action</div>
+                    <h3 class="game-title">Red Zone Rush</h3>
+                    <p class="game-desc">A fast-paced top-down shooter featuring procedural generation and dynamic lighting effects.</p>
+                    
+                    <div class="btn-group">
+                        <a href="https://chaeszz.itch.io/redzonerush" target="_blank" class="btn">View on Itch</a>
+                        <button class="btn btn-secondary trigger-video" data-video="video/web/red-zone-rush.mp4">
+                            Watch Gameplay
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card">
+                <img src="image/optimized/Liwanag_Poster.webp" alt="Liwanag" class="game-img" loading="lazy" decoding="async">
+                <div class="game-info">
+                    <div class="game-tags">Unity / C# / 2D / Puzzle</div>
+                    <h3 class="game-title">Liwanag</h3>
+                    <p class="game-desc">A narrative-driven puzzle platformer where the player uses the environment to clear path and finish the mission.</p>
+                    
+                    <div class="btn-group">
+                        <button class="btn btn-secondary trigger-video" data-video="video/web/liwanag.mp4">
+                            Watch Gameplay
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card">
+                <img src="image/optimized/monsterSlayer.webp" alt="Monster Slayer" class="game-img" loading="lazy" decoding="async">
+                <div class="game-info">
+                    <div class="game-tags">Scratch / C++ / 2D</div>
+                    <h3 class="game-title">Monster Slayer</h3>
+                    <p class="game-desc">A fast-paced arcade style dungeon game.</p>
+                    
+                    <div class="btn-group">
+                        <button class="btn btn-secondary trigger-video" data-video="video/web/monster-slayer.mp4">
+                            Watch Gameplay
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="collaboration" class="container">
+        <h2 class="section-title">Team Projects</h2>
+        <p class="section-subtitle">Games I built together with a team.</p>
+        
+        <div class="games-grid games-grid-team">
+            
+            <div class="game-card">
+                <img src="image/optimized/lumen.webp" alt="Lumen" class="game-img" loading="lazy" decoding="async">
+                <div class="game-info">
+                    <div class="game-tags">Unity / C# / Top-Down</div>
+                    <h3 class="game-title">Lumen</h3>
+                    <p class="game-desc">A top-down shooter made in 8 hours for a one-day game jam.</p>
+                    
+                    <div class="btn-group">
+                        <a href="https://teekooo.itch.io/lumen" target="_blank" class="btn">View on Itch</a>
+                        <!-- <button class="btn btn-secondary trigger-video" data-video="video/web/red-zone-rush.mp4">
+                            Watch Gameplay
+                        </button> -->
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card">
+                <img src="image/optimized/watawars.webp" alt="Watawars" class="game-img" loading="lazy" decoding="async">
+                <div class="game-info">
+                    <div class="game-tags">Unity / C# / 3D</div>
+                    <h3 class="game-title">Watawars</h3>
+                    <p class="game-desc">A fast-paced PvP isometric game.</p>
+                    
+                    <div class="btn-group">
+                        <!-- <a href="#" class="btn">View on GitHub</a> -->
+                        <button class="btn btn-secondary trigger-video" data-video="video/web/watawars.mp4">
+                            Watch Gameplay
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card">
+                <img src="image/optimized/hati.webp" alt="Hati ng Gabi" class="game-img" loading="lazy" decoding="async">
+                <div class="game-info">
+                    <div class="game-tags">Unity / C# / Horror / 3D</div>
+                    <h3 class="game-title">Hati ng Gabi</h3>
+                    <p class="game-desc">First-person psychological horror focused on environmental storytelling and sound design.</p>
+                    
+                    <div class="btn-group">
+                        <a href="https://sunshine-studio5.itch.io/hati-ng-gabi" target="_blank" rel="noopener" class="btn">View on Itch</a>
+                        <button class="btn btn-secondary trigger-video" data-video="video/web/hati-ng-gabi.mp4">
+                            Watch Gameplay
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card">
+                <img src="image/optimized/pasahero.webp" alt="PASAHERO" class="game-img" loading="lazy" decoding="async">
+                <div class="game-info">
+                    <div class="game-tags">2D / Puzzle / Hand-drawn</div>
+                    <h3 class="game-title">PASAHERO</h3>
+                    <p class="game-desc">A casual single-player block puzzle game with Filipino charm. Every piece is a group of passengers, and the board is a classic jeepney.</p>
+                    
+                    <div class="btn-group">
+                        <a href="https://count210-studios.itch.io/pasahero" target="_blank" rel="noopener" class="btn">View on Itch</a>
+                        <a href="https://www.youtube.com/watch?v=No_KJti2is0" target="_blank" rel="noopener" class="btn btn-secondary">
+                            Watch Trailer
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- <section id="characters" class="container">
+        <h2 class="section-title">Character Design & Concept Art</h2>
+        <div class="art-gallery">
+            <div class="art-piece">
+                <img src="#" alt="Character 1" class="art-img">
+                <div class="art-overlay">
+                    <h3>The Cyber Samurai</h3>
+                    <p>Concept for Project Neon Void</p>
+                </div>
+            </div>
+            <div class="art-piece">
+                <img src="image/RedZoneRush_Poster.png" alt="Character 2" class="art-img">
+                <div class="art-overlay">
+                    <h3>Void Creature</h3>
+                    <p>Enemy sheet and turn-arounds</p>
+                </div>
+            </div>
+            <div class="art-piece">
+                <img src="image/profile.jpg" alt="Character 3" class="art-img">
+                <div class="art-overlay">
+                    <h3>Merchant NPC</h3>
+                    <p>Expression sheet and clothing variants</p>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    <footer id="contact">
+        <div class="container">
+            <h2>Let's Make Something Awesome</h2>
+            <p class="footer-lead">Open for commissions and collaborations.<br>
+                <a href="mailto:charleszagada23@gmail.com" class="contact-email">charleszagada23@gmail.com</a>
+            </p>
+            <div class="social-links">
+                <a href="https://www.facebook.com/chaesszy" target="_blank" rel="noopener">Facebook</a>
+                <a href="https://chaeszz.itch.io/" target="_blank" rel="noopener">Itch.io</a>
+                <a href="https://github.com/Chaes1225" target="_blank" rel="noopener">GitHub</a>
+            </div>
+            <p class="footer-copy">&copy; 2026 Charles Zagada. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <div id="videoModal" class="modal" role="dialog" aria-modal="true" aria-label="Video player">
+        <div class="modal-content">
+            <button class="close-btn" type="button" aria-label="Close video">&times;</button>
+            <div class="video-container">
+                </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
